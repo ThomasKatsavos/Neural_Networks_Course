@@ -12,26 +12,32 @@ execution on the "Aristotelis" HPC cluster (partition `ampere`, NVIDIA A100).
 ```
 .
 ├── PRELIMINARY/    # Intermediate assignment: 1-NN, 3-NN, Nearest Class Centroid
-└── FIRST/          # First assignment: CNN + label poisoning + ablation study
+├── FIRST_PART/     # First assignment: CNN + label poisoning + ablation study
+└── SECOND_PART/    # Second assignment: SVMs + 5-fold CV
+
 ```
 
 Each subdirectory corresponds to a distinct stage of the project and is
 self-contained (own scripts, own SLURM job files).
 
-## Dataset
+## Datasets
 
-**CIFAR-100** — 50,000 training images and 10,000 test images, 100 classes
+**CIFAR-100** - 50,000 training images and 10,000 test images, 100 classes
 (3 × 32 × 32 RGB).
+
+**CIFAR-10** - 50,000 training images and 10,000 test images, 10 classes, (3 × 32 × 32 RGB).
 
 ## Requirements
 
 - Python 3.11
 - PyTorch (with CUDA support)
+- SciKit-Learn
 - torchvision, matplotlib (for prediction grids)
+- numpy
 - SLURM (for cluster execution)
 
 ## Execution
-
+### For FIRST_PART and PRELIMINARY:
 ###  *** First follow steps 1-3 from 'PRELIMINARY' folder! ***
 
 
@@ -42,6 +48,7 @@ On the Aristotelis cluster, submit the corresponding SLURM scripts from PRELIMIN
 sbatch run.sbatch
 sbatch run_ablation.sbatch
 ```
+### For SECOND_PART execution can be done on a personal PC (CPU only).
 
 ## Author
 Thomas Katsavos
