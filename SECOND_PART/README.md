@@ -25,7 +25,6 @@ pip install -r requirements.txt
 Πρώτη εκτέλεση (κατεβάζει το CIFAR-10 στο `./data`). Με τις προεπιλογές (`--backend libsvm`, `--max-train 0`, `--max-test 0`, `--cv-samples 3000`) αξιοποιούνται **όλες οι 50.000 train** (45k train + 5k val) και **όλες οι 10.000 test εικόνες**:
 
 ```bash
-cd second-demo
 python -u run_cifar10.py --tune
 ```
 
