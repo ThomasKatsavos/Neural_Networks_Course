@@ -13,7 +13,8 @@ execution on the "Aristotelis" HPC cluster (partition `ampere`, NVIDIA A100).
 .
 ├── PRELIMINARY/    # Intermediate assignment: 1-NN, 3-NN, Nearest Class Centroid
 ├── FIRST_PART/     # First assignment: CNN + label poisoning + ablation study
-└── SECOND_PART/    # Second assignment: SVMs + 5-fold CV
+├── SECOND_PART/    # Second assignment: SVMs + 5-fold CV
+└── THIRD_PART/     # Third assignment: RBF network 
 
 ```
 
@@ -48,7 +49,7 @@ On the Aristotelis cluster, submit the corresponding SLURM scripts from PRELIMIN
 sbatch run.sbatch
 sbatch run_ablation.sbatch
 ```
-### For SECOND_PART execution can be done on a personal PC (CPU only).
+### For SECOND_PART and THIRD_PART, execution can take place on a personal PC (CPU only).
 
 ## Author
 Thomas Katsavos
